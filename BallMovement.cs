@@ -54,7 +54,7 @@ public class BallMovement : MonoBehaviour
             isGrounded = false;
         }
     }
-        //Colision
+        //Colision Handling
     void OnCollisionEnter(Collision collision)
     {
         if (collision.collider.CompareTag("Ground"))
